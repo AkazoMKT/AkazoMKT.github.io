@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wesley Cemabel | Desenvolvedor de soluções digitais</title>
+<meta name="description" content="Wesley Cemabel desenvolve sistemas web, integrações e automação para empresas. Foz do Iguaçu, Paraná.">
+<meta property="og:title" content="Wesley Cemabel | Desenvolvedor de soluções digitais">
+<meta property="og:description" content="Sistemas web, integrações e automação para empresas.">
+<meta name="theme-color" content="#16202b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316202b'/%3E%3Cpath d='M6 10l5 13 5-11 5 11 5-13' fill='none' stroke='%235fa8e8' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16202b;--panel:#1f2c3a;--line-d:#33465a;--soft-d:#b3c1cf;--blue:#5fa8e8;--link:#1c639f;--paper:#fff;--mist:#edf1f5;--line:#d3dbe3;--soft:#475869}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;font:400 17px/1.6 Geist,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img{display:block;width:100%;height:auto}
+h1,h2,h3{font-weight:600;text-wrap:balance}h2{font-size:clamp(28px,3.6vw,40px);line-height:1.12;letter-spacing:-.025em}h3{font-size:20px;line-height:1.3}
+p{text-wrap:pretty;max-width:62ch}a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.w{width:min(1120px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px 16px;z-index:9;color:var(--ink)}
+.top{background:var(--ink);color:#f3f6f9;overflow:hidden}
+nav{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0}
+nav b{font-weight:600}nav ul{display:flex;gap:28px}nav ul a{color:var(--soft-d);text-decoration:none;padding:10px 0;display:block}nav ul a:hover{color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;padding:64px 0 88px}
+h1{font-size:clamp(42px,5.6vw,68px);line-height:1.04;letter-spacing:-.035em}
+.hero p{color:var(--soft-d);font-size:19px;margin:24px 0 32px;max-width:42ch}
+.btn{display:inline-block;background:var(--blue);color:#0c1722;font-weight:600;text-decoration:none;padding:14px 22px;border-radius:10px;transition:background .15s}.btn:hover{background:#86bff0}
+
+
+section{padding:96px 0}
+.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 64px;margin-bottom:48px}
+.case .lead{font-size:19px}.facts{display:grid;gap:20px}.facts dt{font-weight:600}.facts dd{color:var(--soft);max-width:60ch}
+
+figcaption{color:var(--soft);font-size:15px;margin-top:12px}
+.mist{background:var(--mist)}
+.do{margin-top:40px}.do li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 64px;padding:24px 0;border-top:1px solid var(--line)}.do p{color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:40px;counter-reset:s}
+.steps li{counter-increment:s}.steps h3::before{content:counter(s);display:flex;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-size:16px;margin-bottom:16px}.steps p{color:var(--soft);margin-top:6px}
+.tech{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:40px}.tech dt{font-weight:600;margin-bottom:6px}.tech dd{color:var(--soft)}
+footer{background:var(--ink);color:#f3f6f9;padding:88px 0 40px}footer p{color:var(--soft-d);margin:16px 0 28px}.end{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:72px;color:var(--soft-d);font-size:15px}
+.ui{font-size:14px;line-height:1.4;color:#1b2836;background:#f6f8fa;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ui p{max-width:none}.ui small{font-size:12.5px;color:#5a6b7c;display:block}.ui b{font-weight:600}
+.bar{display:flex;align-items:center;gap:22px;background:#fff;border-bottom:1px solid var(--line);padding:0 22px;height:54px;color:#5a6b7c}.bar b{color:#1b2836;margin-right:8px}.bar .on{color:#1c639f;font-weight:600;box-shadow:0 2px 0 #1c639f;line-height:52px}
+.hero .ui{width:860px;border-color:var(--line-d)}.chat{display:grid;grid-template-columns:270px 1fr;height:440px}.list{background:#fff;border-right:1px solid var(--line)}
+.list div{padding:14px 20px;border-bottom:1px solid #e6ebf0}.list .on{background:#e8f1f9}.list i{float:right;font-style:normal;font-size:12.5px;color:#5a6b7c}
+.talk{padding:22px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}.hero .talk p{margin:0;font-size:14px;color:#1b2836;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;width:max-content;max-width:290px}.hero .talk .me{background:#1c639f;border-color:#1c639f;color:#fff;margin-left:180px}.hero .talk .note{background:#fff4dc;border-color:#ecd49a;color:#5f4300}
+.dash{padding:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.dash>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}.dash strong{font-size:34px;line-height:1.2;font-weight:600;letter-spacing:-.02em;display:block}
+.dash .big{grid-column:span 2}.cols{display:flex;align-items:flex-end;gap:12px;height:170px;margin-top:18px}.cols i{flex:1;background:#b9d4ea;border-radius:5px 5px 0 0}.cols .hi{background:#1c639f}
+.todo li{padding:12px 0;border-top:1px solid #e6ebf0}.todo ul{margin-top:12px}
+@media(max-width:860px){.hero,.case{grid-template-columns:minmax(0,1fr)}.hero{padding:32px 0 0;gap:40px}.steps,.tech{grid-template-columns:1fr 1fr}.hero .ui{width:700px;border-radius:12px 0 0 0;border-bottom:0}.hero .chat{height:320px;grid-template-columns:200px 1fr}.do li{grid-template-columns:minmax(0,1fr)}section{padding:64px 0}}
+@media(max-width:520px){nav ul{gap:18px;font-size:16px}nav .o{display:none}.steps{grid-template-columns:1fr}.dash{grid-template-columns:1fr 1fr;padding:16px;gap:12px}.dash>div{padding:16px}.dash>div:nth-child(3){display:none}.todo{grid-column:span 2}.dash strong{font-size:28px}.cols{gap:7px;height:130px}.bar{gap:16px;padding:0 16px}.bar span:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#projeto">Ir para o conteúdo</a>
+<header class="top"><div class="w">
+<nav aria-label="Principal"><b>Wesley Cemabel</b><ul><li><a href="#projeto">Projeto</a></li><li class="o"><a href="#trabalho">Como trabalho</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+<div class="hero"><div><h1>Desenvolvo soluções digitais.</h1><p>Sistemas web, integrações e automação para empresas que querem atender melhor e ter menos trabalho manual.</p><a class="btn" href="https://www.linkedin.com/in/akazomkt-helloworld/">Falar comigo no LinkedIn</a></div>
+<div class="ui" role="img" aria-label="Ilustração de uma central de atendimento, com a lista de conversas e uma cliente sendo passada para a equipe"><div class="bar"><b>Central</b><span>Resumo</span><span class=on>Atendimentos</span><span>Agenda</span><span>Equipe</span></div><div class="chat"><div class="list"><div class="on"><i>10:42</i><b>Júlia Prado</b><small>Consigo mudar para sexta?</small></div><div><i>10:37</i><b>Marcos Lima</b><small>Obrigado, era isso mesmo.</small></div><div><i>10:21</i><b>Oficina Central</b><small>Pode enviar o orçamento.</small></div><div><i>09:58</i><b>Renata Dias</b><small>Qual é o horário de hoje?</small></div><div><i>09:40</i><b>Paulo Reis</b><small>Recebi, está tudo certo.</small></div></div><div class="talk"><p>Oi, tenho horário na quinta. Consigo mudar para sexta?</p><p class="me">Oi, Júlia! Na sexta temos 9h e 14h. Qual prefere?</p><p>14h. E dá para trocar o serviço também?</p><p class="note">Encaminhado para a equipe: troca de serviço</p></div></div></div></div>
+</div></header>
+<main>
+<section id="projeto"><div class="w">
+<div class="case"><div><h2>Central de atendimento pelo WhatsApp</h2></div>
+<dl class="facts"><div><dt>O problema</dt><dd>Empresas perdem clientes quando ninguém consegue responder no WhatsApp.</dd></div>
+<div><dt>A solução</dt><dd>Uma plataforma que responde dúvidas, segue as regras de cada empresa e chama a equipe quando o assunto precisa de uma pessoa.</dd></div>
+<div><dt>Meu trabalho</dt><dd>Desenvolvo o painel de gestão, o portal do cliente e as integrações. Também cuido de segurança, testes e publicação.</dd></div>
+<div><dt>Situação</dt><dd>Em produção, com atendimento real.</dd></div></dl></div>
+<figure><div class="ui" role="img" aria-label="Ilustração de um painel com atendimentos do dia, volume da semana e pendências"><div class="bar"><b>Central</b><span class=on>Resumo</span><span>Atendimentos</span><span>Agenda</span><span>Equipe</span></div><div class="dash"><div><small>Atendimentos hoje</small><strong>84</strong></div><div><small>Tempo até a resposta</small><strong>12 s</strong></div><div><small>Passados para a equipe</small><strong>9</strong></div><div class="big"><b>Atendimentos na semana</b><div class="cols"><i style="height:52%"></i><i style="height:64%"></i><i style="height:58%"></i><i style="height:81%"></i><i class="hi" style="height:96%"></i><i style="height:44%"></i><i style="height:27%"></i></div></div><div class="todo"><b>Pendências</b><ul><li>Responder Júlia Prado<small>Troca de serviço</small></li><li>Confirmar agenda de sexta<small>3 horários</small></li><li>Revisar orçamento<small>Oficina Central</small></li></ul></div></div></div><figcaption>Ilustração de um projeto real. Nome, visual e dados foram trocados por confidencialidade.</figcaption></figure>
+</div></section>
+<section class="mist"><div class="w"><h2>O que eu faço</h2><ul class="do">
+<li><h3>Sistemas web</h3><p>Painéis e portais feitos para a rotina da empresa, no computador e no celular.</p></li>
+<li><h3>Integrações</h3><p>WhatsApp, CRM, banco de dados e outros serviços trocando informações sem ninguém copiar e colar.</p></li>
+<li><h3>Automação</h3><p>Tarefas repetidas rodando sozinhas, com regras claras e aviso quando algo sai do esperado.</p></li></ul></div></section>
+<section id="trabalho"><div class="w"><h2>Como eu trabalho</h2><ol class="steps">
+<li><h3>Entender</h3><p>Primeiro o problema e a rotina de quem vai usar.</p></li>
+<li><h3>Construir</h3><p>Em partes pequenas, para você ver andando.</p></li>
+<li><h3>Testar</h3><p>Funcionamento e segurança, antes de publicar.</p></li>
+<li><h3>Acompanhar</h3><p>Corrigir e melhorar depois que está no ar.</p></li></ol></div></section>
+<section class="mist"><div class="w"><h2>Tecnologias</h2><dl class="tech">
+<div><dt>Telas</dt><dd>Next.js, TypeScript</dd></div><div><dt>Servidor</dt><dd>Node.js, Fastify, Redis</dd></div><div><dt>Dados</dt><dd>PostgreSQL, Supabase</dd></div><div><dt>Integração e automação</dt><dd>APIs, n8n, API do WhatsApp</dd></div></dl></div></section>
+</main>
+<footer id="contato"><div class="w"><h2>Tem um processo que poderia funcionar melhor?</h2><p>Me conte como ele funciona hoje. Também envio meu currículo por mensagem.</p><a class="btn" href="https://www.linkedin.com/in/akazomkt-helloworld/">Falar comigo no LinkedIn</a><div class="end"><span>Wesley Cemabel, desenvolvedor</span><span>Foz do Iguaçu, Paraná</span></div></div></footer>
+</body></html>
